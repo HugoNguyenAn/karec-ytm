@@ -17,7 +17,7 @@
 
 ## Kiến trúc & Tính năng
 
-- **Ghi hình phần cứng Zero-Copy:** Windows Graphics Capture (WGC) → D3D11 → NVENC (`1080p 16:9`, `1080p Dọc 9:16`, `Native`; `30 / 60 / 90 FPS`; tùy chỉnh `CQ`).
+- **Ghi hình NVENC (`1080p 16:9`, `1080p Dọc 9:16`, `Native`; `30 / 60 / 90 FPS`; tùy chỉnh `CQ`).
 - **Âm thanh tách riêng từng cửa sổ:** Bắt âm thanh theo **PID qua WASAPI**, hỗ trợ định tuyến **VB-Cable** riêng cho từng slot.
 - **Tự chuẩn bị trước khi quay:** Tự động bật Lyrics, tua về `0:00`, căn khung `16:9`, hỗ trợ tùy chọn tắt lời hát (Vocal 0%) và chế độ một ngôn ngữ.
 - **Điều khiển song song:** `Quay TẤT CẢ (Ctrl+Enter)`, `Dừng TẤT CẢ`, `Tối ưu tất cả`, `+ Thêm slot`, mở bài theo link/Video ID kèm icon taskbar riêng cho từng slot.
