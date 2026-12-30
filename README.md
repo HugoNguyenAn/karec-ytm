@@ -13,7 +13,7 @@
 
 ## Tổng quan
 
-**karec ytm** (v2.2.1`) là ứng dụng desktop Windows viết bằng **C# / WPF (.NET 10)** giúp mở, quản lý và quay đồng thời nhiều cửa sổ `ytm-rs` với hiệu năng cao. Ứng dụng sử dụng pipeline ghi hình phần cứng **WGC + Direct3D 11 + MediaFoundation NVENC**, tách âm thanh riêng theo từng tiến trình bằng **WASAPI per-PID**, và chạy hoàn toàn cục bộ.
+**karec ytm** (v2.2.1`) là ứng dụng desktop Windows viết bằng **C# / WPF (.NET 10)** giúp mở, quản lý và quay đồng thời nhiều cửa sổ `ytm` với hiệu năng cao. Ứng dụng sử dụng pipeline ghi hình phần cứng **WGC + Direct3D 11 + MediaFoundation NVENC**, tách âm thanh riêng theo từng tiến trình bằng **WASAPI per-PID**, và chạy hoàn toàn cục bộ.
 
 ## Kiến trúc & Tính năng
 
