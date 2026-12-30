@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>karec ytm — YTM-RS Multi-Rec v2.2.1</title>
+  <meta name="description" content="Multi-instance 1080p 60fps window recorder (WGC + D3D11 + NVENC, WASAPI per-PID) for ytm-rs on Windows 10/11." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: rgba(20, 27, 45, 0.85);
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #172554 0%, var(--bg) 48%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.02em; margin-bottom: 12px; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 680px; margin: 0 auto 28px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary { background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+    }
+    .card h3 { font-size: 1.02rem; margin-bottom: 8px; color: #f8fafc; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    footer {
+      text-align: center;
+      margin-top: 44px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">v2.2.1 · Windows 10/11 (x64) · .NET 10 WPF</div>
+      <h1>karec ytm</h1>
+      <p class="subtitle">
+        Multi-instance <strong>1080p 30/60/90 FPS</strong> window recorder (<strong>WGC + D3D11 + NVENC</strong>)
+        for <code>ytm-rs</code> with per-PID <strong>WASAPI</strong> audio isolation.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/HugoNguyenAn/karec-ytm/releases/latest">⬇ Download v2.2.1</a>
+        <a class="btn btn-secondary" href="https://github.com/HugoNguyenAn/karec-ytm/blob/main/README.md">📖 Tiếng Việt</a>
+        <a class="btn btn-secondary" href="https://github.com/HugoNguyenAn/karec-ytm/blob/main/README.en.md">🌐 English</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>⚡ Zero-Copy Capture</h3>
+        <p>WGC + Direct3D 11 + MediaFoundation NVENC supporting 16:9, 9:16 vertical, and native resolution.</p>
+      </div>
+      <div class="card">
+        <h3>🎧 Per-PID WASAPI Audio</h3>
+        <p>Isolates audio per process with optional VB-Cable routing so concurrent recordings stay clean.</p>
+      </div>
+      <div class="card">
+        <h3>✨ Smart Auto-Prepare</h3>
+        <p>Enables Lyrics, seeks to 0:00, fits 16:9, with optional Vocal 0% and single-language modes.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Responsive Fluent UI</h3>
+        <p>In-place <code>INotifyPropertyChanged</code> updates and native <code>SHOpenFolderAndSelectItems</code> reveal.</p>
+      </div>
+      <div class="card">
+        <h3>🎮 GPU &amp; VRAM Monitor</h3>
+        <p>Live GPU usage, VRAM telemetry, encoder detection, and diffed FPS diagnostics.</p>
+      </div>
+      <div class="card">
+        <h3>🖥️ Local &amp; Lightweight</h3>
+        <p>Per-Monitor V2 DPI scaling, zoom controls, zero telemetry, runs entirely offline on Windows.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/HugoNguyenAn">HugoNguyenAn</a> ·
+      <a href="https://github.com/HugoNguyenAn/karec-ytm/blob/main/LICENSE.txt">License</a> ·
+      <a href="https://github.com/HugoNguyenAn/karec-ytm/blob/main/SHA256SUMS.txt">SHA-256</a>
+    </footer>
+  </div>
+</body>
+</html>

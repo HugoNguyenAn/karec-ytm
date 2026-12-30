@@ -1,0 +1,4 @@
+﻿# SHA-256 Checksums for karec ytm v2.2.1
+f2a37b8c509d4b818b15b3ed7c958d0ffe7dfc7c6c84aa75829e418a4e43ac33  karec-ytm-v2.2.1-win-x64.zip
+42ba8423cfa3353c569f771a35ee52180104bd2cf8ee4da4eb097c017fba028d  YtmMultiRec.exe
+6e71e4e8ae1d7603af231b6982688e4791531368f3df53ff50078cec3070774c  YtmMultiRec.dll

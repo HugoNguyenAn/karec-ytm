@@ -1,0 +1,19 @@
+# License — karec ytm (YTM-RS Multi-Rec)
+
+Copyright (c) 2026 HugoNguyenAn
+
+## Tiếng Việt
+Phần mềm được chia sẻ miễn phí cho mục đích cá nhân, học tập và trải nghiệm phi thương mại.
+
+- Bạn có thể tải về và sử dụng miễn phí từ kho GitHub chính thức:
+  https://github.com/HugoNguyenAn/karec-ytm
+- Vui lòng không sử dụng cho mục đích thương mại, bán lại hoặc phân phối lại khi chưa có sự đồng ý của tác giả.
+- Phần mềm được cung cấp nguyên trạng ("as is"), không kèm bảo đảm nào. Tác giả không chịu trách nhiệm cho bất kỳ vấn đề hay thiệt hại nào phát sinh trong quá trình sử dụng.
+
+## English
+This software is provided free of charge for personal, educational, and non-commercial use.
+
+- You may download and use it for free from the official repository:
+  https://github.com/HugoNguyenAn/karec-ytm
+- Please do not use it commercially, sell it, or redistribute modified copies without the author's permission.
+- The software is provided "as is", without warranty of any kind. The author is not liable for any damages arising from its use.
